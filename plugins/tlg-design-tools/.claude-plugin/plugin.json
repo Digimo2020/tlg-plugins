@@ -1,0 +1,7 @@
+{
+  "name": "tlg-design-tools",
+  "version": "0.1.0",
+  "description": "Connects Claude to Blender, CADcraft and Unreal Engine running on your own computer. Revit and AutoCAD come in a later version.",
+  "author": { "name": "TLG Global" },
+  "keywords": ["blender", "cadcraft", "unreal", "3d", "cad", "archviz"]
+}

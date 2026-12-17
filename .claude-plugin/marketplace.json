@@ -1,0 +1,18 @@
+{
+  "name": "tlg-plugins",
+  "owner": { "name": "TLG Global" },
+  "metadata": {
+    "description": "Shared Claude plugins for the TLG team.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "tlg-design-tools",
+      "source": "./plugins/tlg-design-tools",
+      "description": "Connects Claude to Blender, CADcraft and Unreal Engine running on your own computer.",
+      "version": "0.1.0",
+      "category": "design",
+      "keywords": ["blender", "cadcraft", "unreal", "3d", "cad", "archviz"]
+    }
+  ]
+}

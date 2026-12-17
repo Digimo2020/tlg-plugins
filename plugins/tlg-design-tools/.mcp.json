@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://projects.blender.org/lab/blender_mcp.git@v1.0.3#subdirectory=mcp",
+        "blender-mcp"
+      ]
+    },
+    "cadcraft": {
+      "command": "cadcraft-cli",
+      "args": ["mcp", "--connect", "127.0.0.1:7979", "--launch"]
+    },
+    "unreal": {
+      "type": "http",
+      "url": "http://localhost:8000/mcp"
+    }
+  }
+}
